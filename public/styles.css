@@ -49,8 +49,10 @@ section {
 
 footer {
   width: 100%;
+  padding: 28px 24px;
+  border-top: 1px solid var(--line);
   background: #fff;
-  color: var(--ink);
+  color: var(--muted);
   font-size: .9rem;
 }
 
@@ -1240,61 +1242,65 @@ p {
 
 
 
-.footer-brand {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-}
-
-.footer-brand p {
-  max-width: 650px;
-}
-
 .hero-inner,
 .section-inner {
   max-width: 1040px;
   margin: auto;
 }
 
-.team {
-  margin-top: 22px;
-  padding-top: 20px;
-  border-top: 1px solid rgba(217, 233, 223, .2);
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-width: 0;
+}
 
-  border-color: var(--line);
+.footer-brand .institution-logo {
+  display: block;
+  width: auto;
+  max-width: 180px;
+  height: 46px;
+  object-fit: contain;
+}
+
+.footer-brand p {
+  max-width: 220px;
+  margin: 0;
+}
+
+.team {
+  flex: 0 0 auto;
+  padding-left: 32px;
+  border-left: 1px solid var(--line);
 }
 
 .team strong {
-  letter-spacing: .04em;
-
+  display: block;
+  margin-bottom: 8px;
   color: var(--ink);
 }
 
 .team ul {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  list-style: none;
-  padding: 0;
-  margin: 12px 0 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 4px 24px;
+  margin: 0;
+  padding-left: 18px;
 }
 
 .team li {
-  padding: 5px 11px;
-  border: 1px solid rgba(217, 233, 223, .22);
-  border-radius: 30px;
-
-  border-color: var(--line);
+  padding: 0;
   color: var(--muted);
 }
 
 footer .footer-inner {
   display: flex;
-  justify-content: center;
-
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
   width: 100%;
+  max-width: 1040px;
   margin: auto;
-  position: relative;
 }
 
 body.modal-open {
