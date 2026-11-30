@@ -1,6 +1,19 @@
 /* Regras responsivas e condicionais extraídas de styles.css. */
 
 @media (max-width: 760px) {
+  footer .footer-inner {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 22px;
+  }
+
+  .team {
+    width: 100%;
+    padding: 18px 0 0;
+    border-top: 1px solid var(--line);
+    border-left: 0;
+  }
+
   .top {
     align-items: flex-start;
     flex-direction: column;
