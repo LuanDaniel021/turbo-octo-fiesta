@@ -181,14 +181,6 @@
   }
 }
 
-@media (max-width: 520px) {
-  .footer-brand {
-    align-items: flex-start;
-    flex-direction: column;
-    gap: 12px;
-  }
-}
-
 @media (max-width: 760px) {
 
   .overview-grid,
