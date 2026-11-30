@@ -49,9 +49,12 @@ section {
 
 footer {
   width: 100%;
+  padding: 22px 24px;
+  border-top: 1px solid var(--line);
   background: #fff;
-  color: var(--ink);
-  font-size: .9rem;
+  color: var(--muted);
+  font-size: .85rem;
+  text-align: center;
 }
 
 footer p {
@@ -1240,61 +1243,16 @@ p {
 
 
 
-.footer-brand {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-}
-
-.footer-brand p {
-  max-width: 650px;
-}
-
 .hero-inner,
 .section-inner {
   max-width: 1040px;
   margin: auto;
 }
 
-.team {
-  margin-top: 22px;
-  padding-top: 20px;
-  border-top: 1px solid rgba(217, 233, 223, .2);
-
-  border-color: var(--line);
-}
-
-.team strong {
-  letter-spacing: .04em;
-
-  color: var(--ink);
-}
-
-.team ul {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  list-style: none;
-  padding: 0;
-  margin: 12px 0 0;
-}
-
-.team li {
-  padding: 5px 11px;
-  border: 1px solid rgba(217, 233, 223, .22);
-  border-radius: 30px;
-
-  border-color: var(--line);
-  color: var(--muted);
-}
-
 footer .footer-inner {
-  display: flex;
-  justify-content: center;
-
   width: 100%;
+  max-width: 1040px;
   margin: auto;
-  position: relative;
 }
 
 body.modal-open {
