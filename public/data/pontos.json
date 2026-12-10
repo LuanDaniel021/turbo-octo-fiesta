@@ -2,182 +2,202 @@
   "version": 1,
   "position": [
     -26.2354,
-    -51.0833
+    -51.0905
   ],
   "points": [
     {
-      "id": "ecoponto-centro",
-      "name": "EcoPonto Centro",
+      "id": "casa-do-empreendedor-porto-uniao",
+      "name": "Casa do Empreendedor",
       "position": [
-        -26.2386,
-        -51.0786
+        -26.235017654332893, 
+        -51.08483473360234
       ],
       "location": {
         "city": "Porto União",
         "state": "SC",
         "country": "Brasil",
-        "address": "Rua das Araucárias, 125 — Centro"
+        "address": "Rua Frei Rogério, 83 — Centro"
       },
-      "description": "Ponto de recebimento de pequenos eletrônicos, cabos, carregadores e acessórios.",
-      "intro": "Espaço de entrega voluntária voltado a equipamentos eletrônicos de pequeno porte. Os materiais são separados para encaminhamento à triagem e à reciclagem.",
-      "hours": "Atendimento de segunda a sexta-feira, das 9h às 17h.",
+      "description": "Órgão público parceiro da campanha de coleta de eletrônicos em Porto União.",
+      "intro": "Ponto de apoio à campanha regional de coleta de eletrônicos, divulgado em conjunto com os demais órgãos e empresas parceiras de Porto União.",
       "acceptedEquipmentIds": [],
-      "details": [
-        {
-          "title": "Materiais recebidos",
-          "text": "Celulares, carregadores, cabos, fones de ouvido, teclados, mouses e pequenos acessórios eletrônicos."
-        }
-      ],
       "instructions": {
-        "title": "Orientações para entrega",
-        "text": "Sempre que possível, entregue os aparelhos desligados. Remova chips e cartões de memória dos celulares antes do descarte."
+        "title": "Antes de levar",
+        "text": "Confirme diretamente no local o horário de atendimento e os tipos de equipamentos recebidos."
       },
-      "note": "Cadastro fictício para demonstração da interface. Endereço, funcionamento e recebimento não foram verificados."
+      "note": "Ponto divulgado na campanha de coleta de eletrônicos de Porto União (SC) e União da Vitória (PR). Endereço e funcionamento devem ser confirmados no local."
     },
     {
-      "id": "assistencia-byte-sul",
-      "name": "Assistência Byte Sul",
+      "id": "correios-porto-uniao",
+      "name": "Correios",
       "position": [
-        -26.2308,
-        -51.0865
-      ],
-      "location": {
-        "city": "União da Vitória",
-        "state": "PR",
-        "country": "Brasil",
-        "address": "Avenida Bento Munhoz da Rocha, 480 — Centro"
-      },
-      "description": "Estabelecimento demonstrativo que recebe componentes e periféricos sem possibilidade de reaproveitamento.",
-      "intro": "Além dos serviços de manutenção, este estabelecimento demonstra um ponto de entrega para acessórios e componentes eletrônicos que não podem mais ser utilizados.",
-      "hours": "Atendimento de segunda a sexta-feira, das 8h30 às 18h.",
-      "acceptedEquipmentIds": [],
-      "details": [
-        {
-          "title": "Materiais recebidos",
-          "text": "Teclados, mouses, fontes de alimentação, placas eletrônicas, roteadores e cabos de informática."
-        }
-      ],
-      "instructions": {
-        "title": "Condições de entrega",
-        "text": "Componentes devem ser entregues sem embalagens volumosas. Equipamentos grandes precisam de agendamento prévio."
-      },
-      "note": "Cadastro fictício para demonstração da interface. Endereço, funcionamento e recebimento não foram verificados."
-    },
-    {
-      "id": "cooperativa-recicla-uniao",
-      "name": "Cooperativa Recicla União",
-      "position": [
-        -26.241,
-        -51.0758
+        -26.2350356,
+        -51.0842834
       ],
       "location": {
         "city": "Porto União",
         "state": "SC",
         "country": "Brasil",
-        "address": "Rua Expedicionário Edmundo Arrabar, 210 — Bairro Santa Rosa"
+        "address": "Rua Frei Rogério, 171 — Centro"
       },
-      "description": "Cooperativa demonstrativa com triagem de materiais recicláveis e pequenos equipamentos eletrônicos.",
-      "intro": "Unidade de triagem que recebe materiais separados pela população e encaminha cada tipo de resíduo para destinação adequada.",
-      "hours": "Atendimento de segunda a sexta-feira, das 8h às 16h.",
+      "description": "Agência dos Correios (Balcão Cidadão) parceira da campanha de coleta de eletrônicos em Porto União, integrada ao sistema de logística reversa Circulare.",
+      "intro": "Ponto de entrega do sistema de logística reversa Circulare, que recebe pequenos e médios eletroeletrônicos em parceria com os Correios, divulgado em conjunto com os demais órgãos e empresas parceiras de Porto União.",
       "acceptedEquipmentIds": [],
       "details": [
         {
-          "title": "Materiais recebidos",
-          "text": "Rádios portáteis, controles remotos, calculadoras, brinquedos eletrônicos e pequenos aparelhos sem uso."
-        }
-      ],
-      "instructions": {
-        "title": "Preparação dos materiais",
-        "text": "Separe os equipamentos eletrônicos de papel, plástico e metal. Não desmonte aparelhos que ainda contenham baterias internas."
-      },
-      "note": "Cadastro fictício para demonstração da interface. Endereço, funcionamento e recebimento não foram verificados."
-    },
-    {
-      "id": "eletrolar-utilidades",
-      "name": "EletroLar Utilidades",
-      "position": [
-        -26.2278,
-        -51.083
-      ],
-      "location": {
-        "city": "União da Vitória",
-        "state": "PR",
-        "country": "Brasil",
-        "address": "Rua Professora Amazília, 95 — Centro"
-      },
-      "description": "Loja demonstrativa com recebimento de pilhas, baterias portáteis e acessórios de uso doméstico.",
-      "intro": "Ponto de entrega de resíduos eletroeletrônicos de pequeno porte, com foco em pilhas e baterias usadas de equipamentos domésticos.",
-      "hours": "Atendimento de segunda a sábado, das 9h às 18h.",
-      "acceptedEquipmentIds": [],
-      "details": [
-        {
-          "title": "Materiais recebidos",
-          "text": "Pilhas alcalinas, baterias recarregáveis removíveis, baterias de controles e pequenos acessórios eletrônicos."
-        }
-      ],
-      "instructions": {
-        "title": "Cuidados importantes",
-        "text": "Não entregue baterias estufadas, perfuradas ou com sinais de vazamento junto aos resíduos comuns. Peça orientação ao responsável pelo ponto."
-      },
-      "note": "Cadastro fictício para demonstração da interface. Endereço, funcionamento e recebimento não foram verificados."
-    },
-    {
-      "id": "centro-comunitario-sao-pedro",
-      "name": "Centro Comunitário São Pedro",
-      "position": [
-        -26.2352,
-        -51.083
-      ],
-      "location": {
-        "city": "Porto União",
-        "state": "SC",
-        "country": "Brasil",
-        "address": "Rua Frei Canísio, 340 — Bairro São Pedro"
-      },
-      "description": "Local demonstrativo de campanhas periódicas para coleta de equipamentos eletrônicos domésticos.",
-      "intro": "Local utilizado como referência para campanhas de arrecadação de eletroeletrônicos. O recebimento ocorre em datas divulgadas previamente pela organização.",
-      "hours": "Recebimento em campanhas programadas, normalmente aos sábados, das 9h às 15h.",
-      "acceptedEquipmentIds": [],
-      "details": [
-        {
-          "title": "Materiais da campanha",
-          "text": "Monitores, teclados, impressoras pequenas, telefones, cabos e equipamentos de informática em geral."
+          "title": "Parceria Circulare",
+          "text": "A agência integra a rede de pontos de entrega do Circulare (sistema de logística reversa da Circular Brain), que recebe gratuitamente eletroeletrônicos de pequeno e médio porte que caibam em uma caixa de até 100 cm x 100 cm, como celulares, notebooks, cabos e pequenos eletrodomésticos. Lâmpadas, pilhas e baterias não são aceitas. Itens maiores (acima de 30 kg) contam com coleta domiciliar agendada por recicladores parceiros."
         }
       ],
       "instructions": {
         "title": "Antes de levar",
-        "text": "Consulte a programação da campanha para confirmar a data e os tipos de equipamentos aceitos. Não deixe materiais no local fora do período de coleta."
+        "text": "Leve o equipamento em uma caixa de papelão aberta até o balcão e informe seus dados de contato para o registro do descarte."
       },
-      "note": "Cadastro fictício para demonstração da interface. Endereço, calendário e recebimento não foram verificados."
+      "note": "Ponto divulgado na campanha de coleta de eletrônicos de Porto União (SC) e União da Vitória (PR). Endereço e funcionamento devem ser confirmados no local."
     },
     {
-      "id": "ecoponto-sao-cristovao",
-      "name": "Ecoponto São Cristóvão",
+      "id": "secretaria-de-saude-porto-uniao",
+      "name": "Secretaria de Saúde",
       "position": [
-        -26.234,
-        -51.0915
+        -26.2441704,
+        -51.0846824
+      ],
+      "location": {
+        "city": "Porto União",
+        "state": "SC",
+        "country": "Brasil",
+        "address": "Rua Joaquim Nabuco, 244 — São Pedro"
+      },
+      "description": "Unidade da Secretaria de Saúde parceira da campanha de coleta de eletrônicos em Porto União.",
+      "intro": "Ponto de apoio à campanha regional de coleta de eletrônicos, divulgado em conjunto com os demais órgãos e empresas parceiras de Porto União.",
+      "acceptedEquipmentIds": [],
+      "instructions": {
+        "title": "Antes de levar",
+        "text": "Confirme diretamente no local o horário de atendimento e os tipos de equipamentos recebidos."
+      },
+      "note": "Ponto divulgado na campanha de coleta de eletrônicos de Porto União (SC) e União da Vitória (PR). Endereço e funcionamento devem ser confirmados no local."
+    },
+    {
+      "id": "ubs-vice-king-porto-uniao",
+      "name": "UBS Vice King",
+      "position": [
+        -26.262316775666086, 
+        -51.096005611986214
+      ],
+      "location": {
+        "city": "Porto União",
+        "state": "SC",
+        "country": "Brasil",
+        "address": "Avenida João Pessoa, 4695 — Centro"
+      },
+      "description": "Unidade Básica de Saúde parceira da campanha de coleta de eletrônicos em Porto União.",
+      "intro": "Ponto de apoio à campanha regional de coleta de eletrônicos, divulgado em conjunto com os demais órgãos e empresas parceiras de Porto União.",
+      "acceptedEquipmentIds": [],
+      "instructions": {
+        "title": "Antes de levar",
+        "text": "Confirme diretamente no local o horário de atendimento e os tipos de equipamentos recebidos."
+      },
+      "note": "Ponto divulgado na campanha de coleta de eletrônicos de Porto União (SC) e União da Vitória (PR). Endereço e funcionamento devem ser confirmados no local."
+    },
+    {
+      "id": "magazine-luiza-uniao-da-vitoria",
+      "name": "Magazine Luiza",
+      "position": [
+        -26.23176490793465, 
+        -51.08634024209827
       ],
       "location": {
         "city": "União da Vitória",
         "state": "PR",
         "country": "Brasil",
-        "address": "Avenida Paula Freitas, 720 — São Cristóvão"
+        "address": "Avenida Manoel Ribas, 116 — Ponte Nova"
       },
-      "description": "Ponto demonstrativo de coleta de eletrodomésticos compactos e equipamentos de áudio e vídeo.",
-      "intro": "Unidade demonstrativa destinada ao recebimento organizado de pequenos eletrodomésticos e aparelhos de áudio e vídeo fora de uso.",
-      "hours": "Atendimento de terça a sábado, das 8h às 17h.",
+      "description": "Loja parceira da campanha de coleta de eletrônicos em União da Vitória, em parceria com a ABREE.",
+      "intro": "Ponto de coleta de eletroeletrônicos em parceria com a ABREE (Associação Brasileira de Reciclagem de Eletroeletrônicos e Eletrodomésticos), divulgado em conjunto com os demais órgãos e empresas parceiras de União da Vitória.",
       "acceptedEquipmentIds": [],
       "details": [
         {
-          "title": "Materiais recebidos",
-          "text": "Liquidificadores, ferros elétricos, ventiladores pequenos, rádios, caixas de som e aparelhos de DVD."
+          "title": "Parceria ABREE",
+          "text": "A loja integra a rede de pontos de coleta da ABREE, responsável pela logística reversa de eletroeletrônicos em parceria com fabricantes e varejistas."
         }
       ],
       "instructions": {
-        "title": "Limites de recebimento",
-        "text": "Não são recebidos geladeiras, fogões, televisores de grande porte, lâmpadas ou resíduos hospitalares. Para itens volumosos, procure um serviço especializado."
+        "title": "Antes de levar",
+        "text": "Confirme diretamente no local o horário de atendimento e os tipos de equipamentos recebidos."
       },
-      "note": "Cadastro fictício para demonstração da interface. Endereço, funcionamento e recebimento não foram verificados."
+      "note": "Ponto divulgado na campanha de coleta de eletrônicos de Porto União (SC) e União da Vitória (PR). Endereço e funcionamento devem ser confirmados no local."
+    },
+    {
+      "id": "correios-uniao-da-vitoria",
+      "name": "Correios",
+      "position": [
+        -26.232837126981476, 
+        -51.08936295172096
+      ],
+      "location": {
+        "city": "União da Vitória",
+        "state": "PR",
+        "country": "Brasil",
+        "address": "Rua Professor Cleto, 333 — São Bernardo"
+      },
+      "description": "Agência dos Correios (Balcão Cidadão) parceira da campanha de coleta de eletrônicos em União da Vitória, integrada ao sistema de logística reversa Circulare.",
+      "intro": "Ponto de entrega do sistema de logística reversa Circulare, que recebe pequenos e médios eletroeletrônicos em parceria com os Correios, divulgado em conjunto com os demais órgãos e empresas parceiras de União da Vitória.",
+      "acceptedEquipmentIds": [],
+      "details": [
+        {
+          "title": "Parceria Circulare",
+          "text": "A agência integra a rede de pontos de entrega do Circulare (sistema de logística reversa da Circular Brain), que recebe gratuitamente eletroeletrônicos de pequeno e médio porte que caibam em uma caixa de até 100 cm x 100 cm, como celulares, notebooks, cabos e pequenos eletrodomésticos. Lâmpadas, pilhas e baterias não são aceitas. Itens maiores (acima de 30 kg) contam com coleta domiciliar agendada por recicladores parceiros."
+        }
+      ],
+      "instructions": {
+        "title": "Antes de levar",
+        "text": "Leve o equipamento em uma caixa de papelão aberta até o balcão e informe seus dados de contato para o registro do descarte."
+      },
+      "note": "Ponto divulgado na campanha de coleta de eletrônicos de Porto União (SC) e União da Vitória (PR). Endereço e funcionamento devem ser confirmados no local."
+    },
+    {
+      "id": "unespar-uniao-da-vitoria",
+      "name": "UNESPAR",
+      "position": [
+        -26.241967256338622, 
+        -51.0913318275061
+      ],
+      "location": {
+        "city": "União da Vitória",
+        "state": "PR",
+        "country": "Brasil",
+        "address": "Unidade São Basílio Magno — Centro"
+      },
+      "description": "Instituição de ensino superior parceira da campanha de coleta de eletrônicos em União da Vitória.",
+      "intro": "Ponto de apoio à campanha regional de coleta de eletrônicos, divulgado em conjunto com os demais órgãos e empresas parceiras de União da Vitória.",
+      "acceptedEquipmentIds": [],
+      "instructions": {
+        "title": "Antes de levar",
+        "text": "Confirme diretamente no local o horário de atendimento e os tipos de equipamentos recebidos."
+      },
+      "note": "Ponto divulgado na campanha de coleta de eletrônicos de Porto União (SC) e União da Vitória (PR). Endereço e funcionamento devem ser confirmados no local."
+    },
+    {
+      "id": "ugv-uniao-da-vitoria",
+      "name": "UGV",
+      "position": [
+        -26.2506286,
+        -51.0994625
+      ],
+      "location": {
+        "city": "União da Vitória",
+        "state": "PR",
+        "country": "Brasil",
+        "address": "Centro Universitário — Rocio"
+      },
+      "description": "Centro universitário parceiro da campanha de coleta de eletrônicos em União da Vitória.",
+      "intro": "Ponto de apoio à campanha regional de coleta de eletrônicos, divulgado em conjunto com os demais órgãos e empresas parceiras de União da Vitória.",
+      "acceptedEquipmentIds": [],
+      "instructions": {
+        "title": "Antes de levar",
+        "text": "Confirme diretamente no local o horário de atendimento e os tipos de equipamentos recebidos."
+      },
+      "note": "Ponto divulgado na campanha de coleta de eletrônicos de Porto União (SC) e União da Vitória (PR). Endereço e funcionamento devem ser confirmados no local."
     }
   ]
 }
